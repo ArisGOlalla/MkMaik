@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="fix-fans.css" />
   <link rel="stylesheet" href="fix-periodico.css" />
   <link rel="stylesheet" href="tribuna-final.css" />
-  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="robots" content="noindex, nofollow" />
   <link rel="canonical" href="https://www.mkmaik.com/" />
   <link rel="alternate" hreflang="es" href="https://www.mkmaik.com/" />
   <link rel="alternate" hreflang="en" href="https://www.mkmaik.com/en.html" />
@@ -110,6 +110,19 @@
 .mk-all span{font-size:25px}.mk-error:not(:empty){margin-top:14px}
 @media(max-width:850px){#musica .mk-studio{grid-template-columns:1fr;gap:26px;max-width:590px}#musica .mk-story{text-align:center}#musica .mk-story .mk-kicker{justify-content:center}#musica .mk-story p{margin:0 auto 16px;font-size:15px}#musica .mk-art{max-width:210px;margin:26px auto 0}.mk-row{gap:0 10px;padding:17px 0}.mk-row button{width:42px;height:42px}#musica .mk-row p{font-size:13px}.mk-deck .mk-kicker{letter-spacing:.08em}.mk-kicker span{white-space:nowrap}}
 @media(max-width:430px){.mk-row time{grid-column:2;margin-top:8px}.mk-row button{align-self:start}.mk-row{grid-template-columns:42px minmax(0,1fr)}}
+</style><style>
+.mk-news,.mk-agenda{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:34px auto;text-align:left}
+.mk-news>a,.mk-agenda>a{display:flex;flex-direction:column;background:#171719;color:#fff4d8;border:1px solid #c9972f88;overflow:hidden;border-radius:15px;transition:border-color .2s}
+.mk-news>a:hover,.mk-agenda>a:hover{border-color:#ffdc75}
+.mk-news img{display:block;width:100%;height:clamp(175px,20vw,255px);object-fit:cover}.mk-news a:first-child img{object-fit:contain;background:#101012;padding:12px}
+.mk-news a>div,.mk-agenda a>div{flex:1;display:flex;flex-direction:column;align-items:flex-start;padding:clamp(18px,2.4vw,30px);gap:14px}
+.mk-news small,.mk-agenda small{font:700 12px/1.45 Inter,sans-serif;letter-spacing:.1em;color:#eccc88;text-transform:uppercase}
+.mk-news strong,.mk-agenda strong{font:700 clamp(20px,2vw,29px)/1.24 Inter,sans-serif;color:#fff8e4}
+.mk-news span,.mk-agenda span{margin-top:auto;color:#f0c45a;font:700 14px/1.5 Inter,sans-serif}
+.mk-agenda>a{flex-direction:row;align-items:center}.mk-agenda img{width:32%;height:auto;margin-left:18px;border-radius:6px}
+.mk-agenda>a:last-child{background:linear-gradient(100deg,#0f0f11fa,#111115a6),url('assets/images%203/mkmaik-fans-firma.jpg') center 38%/cover}
+.mk-book p{color:#fff7e2;font-size:17px;line-height:1.55}.mk-book a{margin:5px}
+@media(max-width:850px){.mk-news,.mk-agenda{grid-template-columns:1fr;max-width:570px;gap:16px}.mk-agenda img{width:25%;margin-left:12px}}
 </style></head>
 <body>
   <div id="entry" class="entry">
@@ -247,21 +260,11 @@
         <p class="eyebrow">Apariciones especiales · Comunidad · Próxima etapa</p>
         <h2>La tribuna<br><span>de la vibra</span></h2>
 
-        <div class="tribuna-card">
-          <p class="tribuna-kicker">La historia continúa</p>
-          <h3>Los próximos capítulos<br>ya están en marcha.</h3>
-          <p class="tribuna-copy">
-            Nueva música. Nuevas colaboraciones. Nuevos escenarios.
-            La misma esencia: transformar cada historia en frecuencia.
-          </p>
-
-          <div class="tribuna-actions">
-            <a class="btn gold" href="https://www.instagram.com/maik_n.g/" target="_blank" rel="noopener noreferrer">Forma parte del viaje</a>
-            <a class="btn outline" href="#contacto">Contacto profesional</a>
-          </div>
-
-          <p class="tribuna-final">La frecuencia ya ha comenzado.</p>
-        </div>
+        <div class="mk-agenda">
+<a href="discografia.html#discografia"><img loading="lazy" src="assets/que-contradiccion.webp" alt=""><div><small>Próximamente · EP</small><strong>Qué contradicción</strong><span>Descubrir el próximo lanzamiento →</span></div></a>
+<a href="videos.html?filter=music#archivo"><div><small>En directo · Televisión</small><strong>Sobre el escenario</strong><span>Ver conciertos y actuaciones en TV →</span></div></a>
+</div>
+<div class="mk-book"><p>Las próximas fechas se anunciarán aquí y en Instagram.</p><a class="btn gold" href="#contacto">Contratar a MK MAIK</a> <a class="btn outline" href="https://www.instagram.com/maik_n.g/" target="_blank" rel="noopener noreferrer">Seguir en Instagram ↗</a></div>
       </div>
     </section>
 
@@ -271,14 +274,8 @@
         <p class="eyebrow">Prensa · Radio · Televisión</p>
         <h2>Una historia real que ha trascendido la música</h2>
         <p>MK MAIK es miembro profesional de la Academia Latina de la Grabación, la institución que otorga los Latin GRAMMY®. Desde Galicia hasta Los Ángeles, ha compartido su historia en prensa, radio y televisión. Su trayectoria también incluye su participación en la tercera temporada de «Clanes», la serie de Netflix.</p>
-        <a class="newspaper-feature" href="https://www.farodevigo.es/arousa/2026/09/18/mk-maik-aris-gomez-infancia-134418281.html" target="_blank" rel="noopener noreferrer" aria-label="Leer noticia de MK MAIK en Clanes en Faro de Vigo">
-          <img src="assets/images 3/mk-maik-clanes.webp" alt="MK MAIK en una escena de la serie Clanes de Netflix" width="320" height="176" loading="lazy">
-          <div>
-            <span>Reportaje destacado · Netflix</span>
-            <strong>MK MAIK da el salto a Netflix con «Clanes»</strong>
-            <small>Faro de Vigo · 18 de septiembre de 2026 · Leer noticia completa →</small>
-          </div>
-        </a>
+        <div class="mk-news"><a href="https://www.farodevigo.es/arousa/2026/12/04/mk-maik-entra-academia-latina-137181263.html" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3HpgCbp8PHQ2zTf1E8xLh22Xn4l/77a39775-2fce-47e1-8acc-0b6c3ef03208.png" alt=""><div><small>Faro de Vigo · 4 dic 2026</small><strong>MK MAIK entra en la Academia Latina de la Grabación como miembro profesional</strong><span>Leer la noticia ↗</span></div></a>
+<a href="https://www.farodevigo.es/arousa/2026/09/18/mk-maik-aris-gomez-infancia-134418281.html" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="assets/images%203/mk-maik-clanes.webp" alt=""><div><small>Faro de Vigo · 18 sept 2026</small><strong>MK MAIK da el salto a Netflix con «Clanes»</strong><span>Leer el reportaje ↗</span></div></a></div>
         <div class="logos">
           <a href="https://www.instagram.com/p/DYrHqBqNT52/" target="_blank" rel="noreferrer"><strong>TVG</strong><small>Actuación en Luar</small></a>
           <a href="https://www.farodevigo.es/arousa/2014/11/13/jesus-alicia-ven-cumplidos-suenos-17064430.html" target="_blank" rel="noreferrer"><strong>Mediaset</strong><small>Telecinco · historia personal</small></a>
@@ -287,16 +284,15 @@
           <a href="https://www.instagram.com/p/DFNrqrWND_R/" target="_blank" rel="noreferrer"><strong>Cadena SER</strong><small>Participación radio</small></a>
           <a href="https://diariodearousa.elidealgallego.com/vilagarcia/2025-11-10/mk-maik-quiero-transmitir-buena-vibra-sobre-superacion-817155.html" target="_blank" rel="noreferrer"><strong>Diario de Arousa</strong><small>Entrevista</small></a>
           <a href="https://www.instagram.com/p/DPcIPQYjQBv/" target="_blank" rel="noreferrer"><strong>Canal 4</strong><small>Entrevista Lali Torres</small></a>
-          <a href="https://www.instagram.com/p/DPcIPQYjQBv/" target="_blank" rel="noreferrer"><strong>Gran Vía Radio</strong><small>Entrevista musical</small></a>
+          <a href="https://www.youtube.com/watch?v=F-27FkQltzM" target="_blank" rel="noreferrer"><strong>Gran Vía Radio</strong><small>Entrevista musical</small></a>
           <a href="https://www.youtube.com/watch?v=xBLSHfNSK5w" target="_blank" rel="noreferrer"><strong>Vía Radio</strong><small>Entrevista en YouTube</small></a>
           <a href="https://www.instagram.com/reel/DPF_MbJjFSe/" target="_blank" rel="noreferrer"><strong>Visión Latina · Los Ángeles</strong><small>Entrevista internacional</small></a>
-          <a href="https://www.farodevigo.es/arousa/2026/09/18/mk-maik-aris-gomez-infancia-134418281.html" target="_blank" rel="noopener noreferrer"><strong>Faro de Vigo</strong><small>Netflix · Clanes</small></a>
+          
           <a href="https://www.instagram.com/p/DcDpDfJtNVK/" target="_blank" rel="noopener noreferrer"><strong>Antena 3</strong><small>Y ahora Sonsoles</small></a>
-          <a class="press-credential" href="https://www.farodevigo.es/arousa/2026/12/04/mk-maik-entra-academia-latina-137181263.html" target="_blank" rel="noopener noreferrer" aria-label="Latin GRAMMY · Latin Grammy, miembro profesional de la Academia Latina de la Grabación · Faro de Vigo"><strong>Latin GRAMMY</strong><small>Miembro profesional · Academia Latina de la Grabación</small><small>Faro de Vigo ↗</small></a>
+          
         </div>
         <blockquote>“De Galicia a Los Ángeles: una historia de superación compartida por prensa, radio y televisión.”</blockquote>
-        <div class="actions press-actions">
-          <a class="btn gold" href="https://www.farodevigo.es/arousa/2026/09/18/mk-maik-aris-gomez-infancia-134418281.html" target="_blank" rel="noopener noreferrer">Leer noticia principal</a>
+        <div class="actions press-actions"><a class="btn gold" href="videos.html?filter=interview#archivo">Ver entrevistas →</a>
           <a class="btn outline" href="https://www.lavozdegalicia.es/noticia/arousa/2025/02/21/irrupcion-musical-mk-maik/0003_202502A21C2991.htm" target="_blank" rel="noreferrer">Ver La Voz de Galicia</a>
         </div>
       </div>

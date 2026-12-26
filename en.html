@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="fix-fans.css" />
   <link rel="stylesheet" href="fix-periodico.css" />
   <link rel="stylesheet" href="tribuna-final.css" />
-  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="robots" content="noindex, nofollow" />
   <link rel="canonical" href="https://www.mkmaik.com/en.html" />
   <link rel="alternate" hreflang="es" href="https://www.mkmaik.com/" />
   <link rel="alternate" hreflang="en" href="https://www.mkmaik.com/en.html" />
@@ -44,6 +44,7 @@
           "image": "https://www.mkmaik.com/assets/images%203/frecuencia-foto.jpg",
           "description": "Spanish-Argentine recording artist and author of Frecuencia del Superviviente.",
           "sameAs": [
+            "https://open.spotify.com/artist/3OY7Gz7pqpO8EOO5Ahuzsq",
             "https://www.instagram.com/maik_n.g",
             "https://www.tiktok.com/@maik_n.g"
           ]
@@ -74,7 +75,54 @@
       ]
     }
   </script>
-</head>
+<style>.mk-art{width:98%;max-width:480px;aspect-ratio:1.43;position:relative;margin:0 auto;isolation:isolate;pointer-events:none}
+.mk-sleeve,.mk-disc{position:absolute;height:96%;aspect-ratio:1;top:2%;box-shadow:0 12px 25px #0005}
+.mk-disc{right:1%;border-radius:50%;background:repeating-radial-gradient(circle,#1111 0 1px,#0007 1.4px 2px,#ffffff0a 2px 3px),conic-gradient(#101013,#444447 13%,#0a0a0c 24%,#19191b 40%,#070709 51%,#555558 64%,#101013 78%,#101013);border:3px solid #161616}
+.mk-disc:after{content:"";position:absolute;inset:33%;border-radius:50%;background:radial-gradient(circle,#171717 5%,#f1c65d 6% 40%,#141414 41% 42%,#daa32b 43% 68%,#f4cb64 69%);border:3px solid #000}
+.mk-sleeve{left:1%;overflow:hidden;transform:rotate(-4deg);background:#181818;border:1px solid #fff3}
+.mk-sleeve img{width:100%;height:100%;object-fit:contain;display:block}.mk-sleeve{aspect-ratio:1930/1904}
+.mk-sleeve b{position:absolute;inset:auto 0 0;padding:24% 6% 5%;font:900 clamp(18px,2.4vw,36px)/1.2 Cinzel,serif;color:#fff4d5;background:linear-gradient(transparent,#090909eb);letter-spacing:.07em}
+.mk-go{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:14px 21px;min-height:48px;border-radius:32px;font:800 14px/1.3 Inter,sans-serif;transition:transform .18s ease;text-decoration:none}
+.mk-go:hover{transform:translateY(-2px)}
+.mk-go:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media(max-width:760px){.mk-art{max-width:290px}}
+#musica{scroll-margin-top:60px;color:#151518}
+#musica .mk-studio{width:min(1120px,90%);display:grid;grid-template-columns: .95fr 1.15fr;align-items:center;margin:auto;gap:6%;position:relative;z-index:2;text-align:left}
+.mk-story,.mk-deck,.mk-row>div{min-width:0}
+.mk-kicker{display:flex;justify-content:space-between;font:800 11px/1.5 Inter,sans-serif;letter-spacing:.17em;text-transform:uppercase}
+#musica .mk-story h2{color:#161618;font:400 clamp(50px,6.1vw,83px)/1.07 Anton,Impact,sans-serif;text-transform:uppercase;margin:16px 0;letter-spacing:-.012em}
+#musica .mk-story p{font:500 17px/1.55 Inter,sans-serif;margin:0 0 20px;max-width:39ch;color:#251e10}
+#musica .mk-go{background:#151517;color:#fff4d7}
+#musica .mk-art{margin:38px 0 4px;max-width:346px}
+.mk-deck{background:#171719;color:#fff7e2;border-radius:22px;padding:clamp(20px,3vw,38px);box-shadow:0 18px 34px #39280536}
+.mk-deck .mk-kicker{color:#ebc160;padding-bottom:18px;border-bottom:1px solid #ffffff36}
+.mk-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:0 16px;align-items:center;border-bottom:1px solid #ffffff26;padding:21px 0}
+#musica .mk-row h3{margin:0 0 6px;font:700 clamp(20px,2.1vw,28px)/1.2 Inter,sans-serif;letter-spacing:-.025em;color:#fff8e4}
+#musica .mk-row p{font:400 14px/1.5 Inter,sans-serif;color:#c9c4b8;margin:0}
+.mk-row button{width:46px;height:46px;border-radius:50%;border:1px solid #dcb450;background:none;color:#edc264;font-size:16px;cursor:pointer}
+.mk-row button[aria-pressed=true],.mk-row button:hover{background:#edc264;color:#131313}
+.mk-row time{font:500 12px/1 Inter,sans-serif;font-variant-numeric:tabular-nums;color:#d4cbba}
+.mk-row input,.mk-row audio{grid-column:1/-1;width:100%;margin:12px 0 0;accent-color:#edc264}
+.mk-row input{height:20px;cursor:pointer}
+.mk-row [hidden]{display:none!important}
+.mk-all{display:flex;justify-content:space-between;align-items:center;padding-top:22px;color:#efc461;font-size:16px;font-weight:700}
+.mk-all span{font-size:25px}.mk-error:not(:empty){margin-top:14px}
+@media(max-width:850px){#musica .mk-studio{grid-template-columns:1fr;gap:26px;max-width:590px}#musica .mk-story{text-align:center}#musica .mk-story .mk-kicker{justify-content:center}#musica .mk-story p{margin:0 auto 16px;font-size:15px}#musica .mk-art{max-width:210px;margin:26px auto 0}.mk-row{gap:0 10px;padding:17px 0}.mk-row button{width:42px;height:42px}#musica .mk-row p{font-size:13px}.mk-deck .mk-kicker{letter-spacing:.08em}.mk-kicker span{white-space:nowrap}}
+@media(max-width:430px){.mk-row time{grid-column:2;margin-top:8px}.mk-row button{align-self:start}.mk-row{grid-template-columns:42px minmax(0,1fr)}}
+</style><style>
+.mk-news,.mk-agenda{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:34px auto;text-align:left}
+.mk-news>a,.mk-agenda>a{display:flex;flex-direction:column;background:#171719;color:#fff4d8;border:1px solid #c9972f88;overflow:hidden;border-radius:15px;transition:border-color .2s}
+.mk-news>a:hover,.mk-agenda>a:hover{border-color:#ffdc75}
+.mk-news img{display:block;width:100%;height:clamp(175px,20vw,255px);object-fit:cover}.mk-news a:first-child img{object-fit:contain;background:#101012;padding:12px}
+.mk-news a>div,.mk-agenda a>div{flex:1;display:flex;flex-direction:column;align-items:flex-start;padding:clamp(18px,2.4vw,30px);gap:14px}
+.mk-news small,.mk-agenda small{font:700 12px/1.45 Inter,sans-serif;letter-spacing:.1em;color:#eccc88;text-transform:uppercase}
+.mk-news strong,.mk-agenda strong{font:700 clamp(20px,2vw,29px)/1.24 Inter,sans-serif;color:#fff8e4}
+.mk-news span,.mk-agenda span{margin-top:auto;color:#f0c45a;font:700 14px/1.5 Inter,sans-serif}
+.mk-agenda>a{flex-direction:row;align-items:center}.mk-agenda img{width:32%;height:auto;margin-left:18px;border-radius:6px}
+.mk-agenda>a:last-child{background:linear-gradient(100deg,#0f0f11fa,#111115a6),url('assets/images%203/mkmaik-fans-firma.jpg') center 38%/cover}
+.mk-book p{color:#fff7e2;font-size:17px;line-height:1.55}.mk-book a{margin:5px}
+@media(max-width:850px){.mk-news,.mk-agenda{grid-template-columns:1fr;max-width:570px;gap:16px}.mk-agenda img{width:25%;margin-left:12px}}
+</style></head>
 <body>
   <div id="entry" class="entry">
     <div class="entry-card">
@@ -142,63 +190,46 @@
     </section>
 
     <section id="musica" class="yellow torn-top torn-bottom">
-      <div class="wrap center">
-        <p class="eyebrow dark">Discografía</p>
-        <h2 class="big dark">Most listened-to songs</h2>
-        <p class="dark copy">Songs that tell a life story. Press play and discover each one.</p>
-      </div>
-      <div class="track-grid wrap playlist-four">
-        <article class="track frecuencia-card">
-          <div class="track-art">F</div>
-          <div>
-            <span>Single</span>
-            <h3>Frecuencia</h3>
-            <p class="track-desc">Lyrics: Aris Gómez Olalla · A deeper connection. Pure frequency.<br>Released under Epic Records.</p>
-            <audio controls preload="metadata" src="assets/audio/frecuencia.m4a"></audio>
-            <button type="button" class="mobile-track-play" aria-label="Play song" aria-pressed="false"><span aria-hidden="true" class="mobile-play-icon">▶</span><span class="mobile-play-label">Escuchar</span></button>
-            <span class="mobile-track-duration" aria-label="Song duration">--:--</span>
-          </div>
-        </article>
-        <article class="track">
-          <div class="track-art">R</div>
-          <div>
-            <span>Single</span>
-            <h3>ROSÉ</h3>
-            <p class="track-desc">An exclusive party. A dangerous secret. A refuge where everything can change.</p>
-            <audio controls preload="metadata" src="assets/audio/rose.mp3"></audio>
-            <button type="button" class="mobile-track-play" aria-label="Play song" aria-pressed="false"><span aria-hidden="true" class="mobile-play-icon">▶</span><span class="mobile-play-label">Escuchar</span></button>
-            <span class="mobile-track-duration" aria-label="Song duration">--:--</span>
-          </div>
-        </article>
-        <article class="track">
-          <div class="track-art">O</div>
-          <div>
-            <span>Single</span>
-            <h3>One Of One</h3>
-            <p class="track-desc">From silence and pain to a true story of strength, resilience and purpose.</p>
-            <audio controls preload="metadata" src="assets/audio/one-of-one.mp3"></audio>
-            <button type="button" class="mobile-track-play" aria-label="Play song" aria-pressed="false"><span aria-hidden="true" class="mobile-play-icon">▶</span><span class="mobile-play-label">Escuchar</span></button>
-            <span class="mobile-track-duration" aria-label="Song duration">--:--</span>
-          </div>
-        </article>
-        <article class="track">
-          <div class="track-art">F</div>
-          <div>
-            <span>Single</span>
-            <h3>Fanática</h3>
-            <p class="track-desc">For every fan who feels the energy of each song.</p>
-            <audio controls preload="metadata" src="assets/audio/fanatica.mp3"></audio>
-            <button type="button" class="mobile-track-play" aria-label="Play song" aria-pressed="false"><span aria-hidden="true" class="mobile-play-icon">▶</span><span class="mobile-play-label">Escuchar</span></button>
-            <span class="mobile-track-duration" aria-label="Song duration">--:--</span>
-          </div>
-        </article>
-      </div>
-      <div class="mobile-discography-more wrap" aria-label="More music by MK MAIK">
-        <a class="mobile-discography-page-link" href="discography-en.html#discografia" aria-label="Explore all 18 MK MAIK songs on the discography page">EXPLORE ALL 18 SONGS <span aria-hidden="true">↗</span></a>
-        <p class="mobile-discography-platform-label">OR LISTEN ON</p>
-        <div class="mobile-discography-platforms">
-          <a href="https://open.spotify.com/intl-es/artist/3OY7Gz7pqpO8EOO5Ahuzsq" target="_blank" rel="noopener noreferrer">SPOTIFY <span aria-hidden="true">↗</span></a>
-          <a href="https://music.apple.com/es/artist/mk-maik/1501827008" target="_blank" rel="noopener noreferrer">APPLE MUSIC <span aria-hidden="true">↗</span></a>
+      <div class="mk-studio">
+        <div class="mk-story">
+          <div class="mk-kicker">MK MAIK &nbsp; / &nbsp; Discography</div>
+          <h2>Every song,<br>a chapter.</h2>
+          <p>Some stories are easier for me to sing than to tell. Here are four of them.</p>
+          <a class="mk-go" href="https://open.spotify.com/artist/3OY7Gz7pqpO8EOO5Ahuzsq" target="_blank" rel="noopener noreferrer">Listen on Spotify <span aria-hidden="true">↗</span></a>
+          <p style="font-weight:700;letter-spacing:.04em">Coming soon · Qué contradicción EP</p><div class="mk-art"><div class="mk-disc"></div><div class="mk-sleeve"><img src="assets/que-contradiccion.webp" alt="Cover of Qué contradicción, the upcoming EP by MK MAIK" width="1930" height="1904"></div></div>
+        </div>
+        <div class="mk-deck">
+          <div class="mk-kicker">Picked by MK MAIK <span>01 — 04</span></div>
+          <article class="mk-row">
+            <button type="button" aria-label="Play Frecuencia" aria-pressed="false" hidden>▶</button>
+            <div><h3>Frecuencia</h3><p>That moment when you feel a connection before you have the words for it.<br>Lyrics by Aris Gómez Olalla · Epic Records.</p></div>
+            <time>—</time>
+            <audio src="assets/audio/frecuencia.m4a" controls preload="metadata"></audio>
+            <input hidden type="range" min="0" max="1000" value="0" aria-label="Seek in Frecuencia">
+          </article>
+<article class="mk-row">
+            <button type="button" aria-label="Play ROSÉ" aria-pressed="false" hidden>▶</button>
+            <div><h3>ROSÉ</h3><p>An exclusive party. A dangerous secret. A hideaway where everything can change.</p></div>
+            <time>—</time>
+            <audio src="assets/audio/rose.mp3" controls preload="metadata"></audio>
+            <input hidden type="range" min="0" max="1000" value="0" aria-label="Seek in ROSÉ">
+          </article>
+<article class="mk-row">
+            <button type="button" aria-label="Play One Of One" aria-pressed="false" hidden>▶</button>
+            <div><h3>One Of One</h3><p>From a boy who kept quiet at school to a man who sings his story on stage.</p></div>
+            <time>—</time>
+            <audio src="assets/audio/one-of-one.mp3" controls preload="metadata"></audio>
+            <input hidden type="range" min="0" max="1000" value="0" aria-label="Seek in One Of One">
+          </article>
+<article class="mk-row">
+            <button type="button" aria-label="Play Fanática" aria-pressed="false" hidden>▶</button>
+            <div><h3>Fanática</h3><p>For everyone who knows the words and starts singing before the chorus kicks in.</p></div>
+            <time>—</time>
+            <audio src="assets/audio/fanatica.mp3" controls preload="metadata"></audio>
+            <input hidden type="range" min="0" max="1000" value="0" aria-label="Seek in Fanática">
+          </article>
+          <a class="mk-all" href="discography-en.html#discografia">Discover Qué contradicción <span aria-hidden="true">→</span></a>
+          <div class="mk-error" role="status"></div>
         </div>
       </div>
       <div class="bill-bridge wrap">
@@ -211,7 +242,7 @@
         <div>
           <p class="eyebrow">Chapter 0</p>
           <h2>The origin</h2>
-          <p>Jesús Güimil Beiras, known as MK MAIK, was born in Vigo and has Argentine roots. His life has been shaped by a search for identity, bullying, resilience and an inner strength that eventually found its voice through music.</p>
+          <p>Jesús Güimil Beiras, known as MK MAIK, is a Galician singer and songwriter with Argentine roots. Born in Vigo in 1990, he blends urban pop, reggaeton and trap to tell the story of finding his voice after years of bullying and questions about his identity.</p>
           <p>His message isn't a performance: it comes from lived experience. Out of silence came his voice, and from that voice, his legacy.</p>
           <a href="libro.html" class="btn outline">Read the full story</a>
         </div>
@@ -228,21 +259,11 @@
         <p class="eyebrow">Special appearances · Community · What's next</p>
         <h2>The stage<br><span>of good vibes</span></h2>
 
-        <div class="tribuna-card">
-          <p class="tribuna-kicker">The story continues</p>
-          <h3>The next chapters<br>are already underway.</h3>
-          <p class="tribuna-copy">
-            New music. New collaborations. New stages.
-            The same spirit: turning every story into a frequency.
-          </p>
-
-          <div class="tribuna-actions">
-            <a class="btn gold" href="https://www.instagram.com/maik_n.g/" target="_blank" rel="noopener noreferrer">Join the journey</a>
-            <a class="btn outline" href="#contacto">Professional inquiries</a>
-          </div>
-
-          <p class="tribuna-final">The frequency has already begun.</p>
-        </div>
+        <div class="mk-agenda">
+<a href="discography-en.html#discografia"><img loading="lazy" src="assets/que-contradiccion.webp" alt=""><div><small>Coming soon · EP</small><strong>Qué contradicción</strong><span>Explore the upcoming release →</span></div></a>
+<a href="videos-en.html?filter=music#archivo"><div><small>Live · Television</small><strong>On stage</strong><span>Watch concerts and TV performances →</span></div></a>
+</div>
+<div class="mk-book"><p>New dates will be announced here and on Instagram.</p><a class="btn gold" href="#contacto">Book MK MAIK</a> <a class="btn outline" href="https://www.instagram.com/maik_n.g/" target="_blank" rel="noopener noreferrer">Follow on Instagram ↗</a></div>
       </div>
     </section>
 
@@ -251,15 +272,9 @@
       <div class="wrap">
         <p class="eyebrow">Press · Radio · Television</p>
         <h2>A true story that goes beyond music</h2>
-        <p>MK MAIK's journey has drawn attention from television, radio, digital platforms and the press, which have followed his musical and personal development.</p>
-        <a class="newspaper-feature" href="https://www.farodevigo.es/arousa/2026/09/18/mk-maik-aris-gomez-infancia-134418281.html" target="_blank" rel="noopener noreferrer" aria-label="Read the Faro de Vigo report on MK MAIK and Clanes">
-          <img src="assets/images 3/mk-maik-clanes.webp" alt="MK MAIK on the set of Netflix's Clanes" width="320" height="176" loading="lazy">
-          <div>
-            <span>Featured press coverage · Netflix</span>
-            <strong>MK MAIK steps into Netflix's Clanes</strong>
-            <small>Faro de Vigo · September 18, 2026 · Read the full article →</small>
-          </div>
-        </a>
+        <p>MK MAIK is a professional member of the Latin Recording Academy, which presents the Latin GRAMMY Awards. He has shared his story on radio and television from Galicia to Los Angeles and appears in season three of the Netflix series Clanes.</p>
+        <div class="mk-news"><a href="https://www.farodevigo.es/arousa/2026/12/04/mk-maik-entra-academia-latina-137181263.html" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3HpgCbp8PHQ2zTf1E8xLh22Xn4l/77a39775-2fce-47e1-8acc-0b6c3ef03208.png" alt=""><div><small>Faro de Vigo · Dec 4, 2026</small><strong>MK MAIK joins the Latin Recording Academy as a professional member</strong><span>Read the article ↗</span></div></a>
+<a href="https://www.farodevigo.es/arousa/2026/09/18/mk-maik-aris-gomez-infancia-134418281.html" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="assets/images%203/mk-maik-clanes.webp" alt=""><div><small>Faro de Vigo · Sep 18, 2026</small><strong>MK MAIK appears in the Netflix series Clanes</strong><span>Read the feature ↗</span></div></a></div>
         <div class="logos">
           <a href="https://www.instagram.com/p/DYrHqBqNT52/" target="_blank" rel="noreferrer"><strong>TVG</strong><small>Performance on Luar</small></a>
           <a href="https://www.farodevigo.es/arousa/2014/11/13/jesus-alicia-ven-cumplidos-suenos-17064430.html" target="_blank" rel="noreferrer"><strong>Mediaset</strong><small>Telecinco · personal story</small></a>
@@ -268,16 +283,15 @@
           <a href="https://www.instagram.com/p/DFNrqrWND_R/" target="_blank" rel="noreferrer"><strong>Cadena SER</strong><small>Radio appearance</small></a>
           <a href="https://diariodearousa.elidealgallego.com/vilagarcia/2025-11-10/mk-maik-quiero-transmitir-buena-vibra-sobre-superacion-817155.html" target="_blank" rel="noreferrer"><strong>Diario de Arousa</strong><small>Interview</small></a>
           <a href="https://www.instagram.com/p/DPcIPQYjQBv/" target="_blank" rel="noreferrer"><strong>Canal 4</strong><small>Lali Torres interview</small></a>
-          <a href="https://www.instagram.com/p/DPcIPQYjQBv/" target="_blank" rel="noreferrer"><strong>Gran Vía Radio</strong><small>Music interview</small></a>
+          <a href="https://www.youtube.com/watch?v=F-27FkQltzM" target="_blank" rel="noreferrer"><strong>Gran Vía Radio</strong><small>Music interview</small></a>
           <a href="https://www.youtube.com/watch?v=xBLSHfNSK5w" target="_blank" rel="noreferrer"><strong>Vía Radio</strong><small>YouTube interview</small></a>
           <a href="https://www.instagram.com/reel/DPF_MbJjFSe/" target="_blank" rel="noreferrer"><strong>Visión Latina · Los Ángeles</strong><small>International interview</small></a>
-          <a href="https://www.farodevigo.es/arousa/2026/09/18/mk-maik-aris-gomez-infancia-134418281.html" target="_blank" rel="noopener noreferrer"><strong>Faro de Vigo</strong><small>Netflix · Clanes</small></a>
+          
           <a href="https://www.instagram.com/p/DcDpDfJtNVK/" target="_blank" rel="noopener noreferrer"><strong>Antena 3</strong><small>Y ahora Sonsoles</small></a>
-          <a class="press-credential" href="https://www.farodevigo.es/arousa/2026/12/04/mk-maik-entra-academia-latina-137181263.html" target="_blank" rel="noopener noreferrer" aria-label="Latin GRAMMY · Latin Recording Academy professional member · Faro de Vigo"><strong>Latin GRAMMY</strong><small>Professional member · The Latin Recording Academy</small><small>Faro de Vigo ↗</small></a>
+          
         </div>
         <blockquote>“From Galicia to Los Angeles: a story of resilience shared across television, radio and the press.”</blockquote>
-        <div class="actions press-actions">
-          <a class="btn gold" href="https://www.farodevigo.es/arousa/2026/09/18/mk-maik-aris-gomez-infancia-134418281.html" target="_blank" rel="noopener noreferrer">Read the featured article</a>
+        <div class="actions press-actions"><a class="btn gold" href="videos-en.html?filter=interview#archivo">Watch interviews →</a>
           <a class="btn outline" href="https://www.lavozdegalicia.es/noticia/arousa/2025/02/21/irrupcion-musical-mk-maik/0003_202502A21C2991.htm" target="_blank" rel="noreferrer">Read La Voz de Galicia</a>
         </div>
       </div>
@@ -527,5 +541,24 @@
 
   <script src="script-en.js"></script>
 <script src="mobile-menu-en.js" defer></script>
-</body>
+<script>
+(()=>{
+ const status=document.querySelector('.mk-error');
+ const fmt=n=>Math.floor(n/60)+':'+String(Math.floor(n%60)).padStart(2,'0');
+ document.querySelectorAll('.mk-row').forEach(row=>{
+  const audio=row.querySelector('audio'),btn=row.querySelector('button'),seek=row.querySelector('input'),time=row.querySelector('time'),name=row.querySelector('h3').textContent;
+  audio.controls=false;btn.hidden=false;
+  function refresh(){
+   const on=!audio.paused&&!audio.ended,ok=Number.isFinite(audio.duration)&&audio.duration>0;
+   btn.textContent=on?'Ⅱ':'▶';btn.setAttribute('aria-pressed',String(on));btn.setAttribute('aria-label',(on?'Pause ':'Play ')+name);
+   seek.hidden=!ok||(!on&&!audio.currentTime)||audio.ended;
+   if(ok){time.textContent=fmt(on?audio.currentTime:audio.duration);seek.value=Math.round(audio.currentTime/audio.duration*1000);seek.setAttribute('aria-valuetext',fmt(audio.currentTime)+' of '+fmt(audio.duration))}
+  }
+  btn.onclick=()=>{status.textContent='';if(!audio.paused){audio.pause();return}audio.play().catch(e=>{if(e.name!=='AbortError')status.textContent='Unable to play '+name+'. Try Spotify instead.';refresh()})};
+  seek.oninput=()=>{if(Number.isFinite(audio.duration))audio.currentTime=audio.duration*seek.value/1000};
+  ['loadedmetadata','timeupdate','play','pause','ended','durationchange'].forEach(ev=>audio.addEventListener(ev,refresh));refresh();
+ });
+ document.getElementById('introAudio').addEventListener('pause',()=>document.getElementById('muteBtn').textContent='▶');
+})();
+</script></body>
 </html>
