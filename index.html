@@ -76,13 +76,41 @@
     }
   </script>
 <style>@media(min-width:761px){#musica .desktop-catalog{margin:36px auto 0;text-align:center}}@media(max-width:760px){#musica .desktop-catalog{display:none}}</style>
-<style>
-a.mk-spotify{display:inline-flex;align-items:center;justify-content:center;gap:.55em;max-width:100%;padding:13px 20px;margin-top:16px;background:#141414;color:#fff;border:1px solid #d5ab4d;border-radius:32px;font:700 15px/1.35 Inter,Arial,sans-serif;text-decoration:none;text-align:center;box-sizing:border-box}
-a.mk-spotify:hover,a.mk-spotify:focus-visible{background:#282828;color:#ffe197}
-.song-info a.mk-track-search{display:inline-flex;align-items:center;min-height:30px;font:600 13px/1.35 Inter,Arial,sans-serif;color:#efc969;text-decoration:underline;text-underline-offset:3px}
-.song-info a.mk-track-search:hover,.song-info a.mk-track-search:focus-visible{color:white}
-</style>
-</head>
+<style>.mk-art{width:98%;max-width:480px;aspect-ratio:1.43;position:relative;margin:0 auto;isolation:isolate;pointer-events:none}
+.mk-sleeve,.mk-disc{position:absolute;height:96%;aspect-ratio:1;top:2%;box-shadow:0 12px 25px #0005}
+.mk-disc{right:1%;border-radius:50%;background:repeating-radial-gradient(circle,#1111 0 1px,#0007 1.4px 2px,#ffffff0a 2px 3px),conic-gradient(#101013,#444447 13%,#0a0a0c 24%,#19191b 40%,#070709 51%,#555558 64%,#101013 78%,#101013);border:3px solid #161616}
+.mk-disc:after{content:"";position:absolute;inset:33%;border-radius:50%;background:radial-gradient(circle,#171717 5%,#f1c65d 6% 40%,#141414 41% 42%,#daa32b 43% 68%,#f4cb64 69%);border:3px solid #000}
+.mk-sleeve{left:1%;overflow:hidden;transform:rotate(-4deg);background:#181818;border:1px solid #fff3}
+.mk-sleeve img{width:100%;height:100%;object-fit:cover;display:block}
+.mk-sleeve b{position:absolute;inset:auto 0 0;padding:24% 6% 5%;font:900 clamp(18px,2.4vw,36px)/1.2 Cinzel,serif;color:#fff4d5;background:linear-gradient(transparent,#090909eb);letter-spacing:.07em}
+.mk-go{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:14px 21px;min-height:48px;border-radius:32px;font:800 14px/1.3 Inter,sans-serif;transition:transform .18s ease;text-decoration:none}
+.mk-go:hover{transform:translateY(-2px)}
+.mk-go:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media(max-width:760px){.mk-art{max-width:290px}}
+#musica{scroll-margin-top:60px;color:#151518}
+#musica .mk-studio{width:min(1120px,90%);display:grid;grid-template-columns: .95fr 1.15fr;align-items:center;margin:auto;gap:6%;position:relative;z-index:2;text-align:left}
+.mk-story,.mk-deck,.mk-row>div{min-width:0}
+.mk-kicker{display:flex;justify-content:space-between;font:800 11px/1.5 Inter,sans-serif;letter-spacing:.17em;text-transform:uppercase}
+#musica .mk-story h2{color:#161618;font:400 clamp(50px,6.1vw,83px)/1.07 Anton,Impact,sans-serif;text-transform:uppercase;margin:16px 0;letter-spacing:-.012em}
+#musica .mk-story p{font:500 17px/1.55 Inter,sans-serif;margin:0 0 20px;max-width:39ch;color:#251e10}
+#musica .mk-go{background:#151517;color:#fff4d7}
+#musica .mk-art{margin:38px 0 4px;max-width:346px}
+.mk-deck{background:#171719;color:#fff7e2;border-radius:22px;padding:clamp(20px,3vw,38px);box-shadow:0 18px 34px #39280536}
+.mk-deck .mk-kicker{color:#ebc160;padding-bottom:18px;border-bottom:1px solid #ffffff36}
+.mk-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:0 16px;align-items:center;border-bottom:1px solid #ffffff26;padding:21px 0}
+#musica .mk-row h3{margin:0 0 6px;font:700 clamp(20px,2.1vw,28px)/1.2 Inter,sans-serif;letter-spacing:-.025em;color:#fff8e4}
+#musica .mk-row p{font:400 14px/1.5 Inter,sans-serif;color:#c9c4b8;margin:0}
+.mk-row button{width:46px;height:46px;border-radius:50%;border:1px solid #dcb450;background:none;color:#edc264;font-size:16px;cursor:pointer}
+.mk-row button[aria-pressed=true],.mk-row button:hover{background:#edc264;color:#131313}
+.mk-row time{font:500 12px/1 Inter,sans-serif;font-variant-numeric:tabular-nums;color:#d4cbba}
+.mk-row input,.mk-row audio{grid-column:1/-1;width:100%;margin:12px 0 0;accent-color:#edc264}
+.mk-row input{height:20px;cursor:pointer}
+.mk-row [hidden]{display:none!important}
+.mk-all{display:flex;justify-content:space-between;align-items:center;padding-top:22px;color:#efc461;font-size:16px;font-weight:700}
+.mk-all span{font-size:25px}.mk-error:not(:empty){margin-top:14px}
+@media(max-width:850px){#musica .mk-studio{grid-template-columns:1fr;gap:26px;max-width:590px}#musica .mk-story{text-align:center}#musica .mk-story .mk-kicker{justify-content:center}#musica .mk-story p{margin:0 auto 16px;font-size:15px}#musica .mk-art{max-width:210px;margin:26px auto 0}.mk-row{gap:0 10px;padding:17px 0}.mk-row button{width:42px;height:42px}#musica .mk-row p{font-size:13px}.mk-deck .mk-kicker{letter-spacing:.08em}.mk-kicker span{white-space:nowrap}}
+@media(max-width:430px){.mk-row time{grid-column:2;margin-top:8px}.mk-row button{align-self:start}.mk-row{grid-template-columns:42px minmax(0,1fr)}}
+</style></head>
 <body>
   <div id="entry" class="entry">
     <div class="entry-card">
@@ -150,65 +178,46 @@ a.mk-spotify:hover,a.mk-spotify:focus-visible{background:#282828;color:#ffe197}
     </section>
 
     <section id="musica" class="yellow torn-top torn-bottom">
-      <div class="wrap center">
-        <p class="eyebrow dark">Discografía</p>
-        <h2 class="big dark">Cada canción, un capítulo</h2>
-        <p class="dark copy">Hay historias que me cuesta contar hablando y me salen cantando. Aquí tienes cuatro de ellas, del pop urbano al reguetón y al trap.</p>
-        <a class="mk-spotify" href="https://open.spotify.com/artist/3OY7Gz7pqpO8EOO5Ahuzsq" target="_blank" rel="noopener noreferrer">Escuchar a MK MAIK en Spotify <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="track-grid wrap playlist-four">
-        <article class="track frecuencia-card">
-          <div class="track-art">F</div>
-          <div>
-            <span>Single</span>
-            <h3>Frecuencia</h3>
-            <p class="track-desc">Una canción sobre esa conexión que se siente antes de ponerle nombre.<br>Letra de Aris Gómez Olalla · Epic Records.</p>
-            <audio controls preload="metadata" src="assets/audio/frecuencia.m4a"></audio>
-            <button type="button" class="mobile-track-play" aria-label="Reproducir canción" aria-pressed="false"><span aria-hidden="true" class="mobile-play-icon">▶</span><span class="mobile-play-label">Escuchar</span></button>
-            <span class="mobile-track-duration" aria-label="Duración de la canción">--:--</span>
-          </div>
-        </article>
-        <article class="track">
-          <div class="track-art">R</div>
-          <div>
-            <span>Single</span>
-            <h3>ROSÉ</h3>
-            <p class="track-desc">Una fiesta exclusiva. Un secreto peligroso. Un refugio donde todo puede cambiar.</p>
-            <audio controls preload="metadata" src="assets/audio/rose.mp3"></audio>
-            <button type="button" class="mobile-track-play" aria-label="Reproducir canción" aria-pressed="false"><span aria-hidden="true" class="mobile-play-icon">▶</span><span class="mobile-play-label">Escuchar</span></button>
-            <span class="mobile-track-duration" aria-label="Duración de la canción">--:--</span>
-          </div>
-        </article>
-        <article class="track">
-          <div class="track-art">O</div>
-          <div>
-            <span>Single</span>
-            <h3>One Of One</h3>
-            <p class="track-desc">Del niño que callaba en el colegio al hombre que hoy se sube a un escenario.</p>
-            <audio controls preload="metadata" src="assets/audio/one-of-one.mp3"></audio>
-            <button type="button" class="mobile-track-play" aria-label="Reproducir canción" aria-pressed="false"><span aria-hidden="true" class="mobile-play-icon">▶</span><span class="mobile-play-label">Escuchar</span></button>
-            <span class="mobile-track-duration" aria-label="Duración de la canción">--:--</span>
-          </div>
-        </article>
-        <article class="track">
-          <div class="track-art">F</div>
-          <div>
-            <span>Single</span>
-            <h3>Fanática</h3>
-            <p class="track-desc">Para quienes se saben la letra y empiezan a cantar antes de que llegue el estribillo.</p>
-            <audio controls preload="metadata" src="assets/audio/fanatica.mp3"></audio>
-            <button type="button" class="mobile-track-play" aria-label="Reproducir canción" aria-pressed="false"><span aria-hidden="true" class="mobile-play-icon">▶</span><span class="mobile-play-label">Escuchar</span></button>
-            <span class="mobile-track-duration" aria-label="Duración de la canción">--:--</span>
-          </div>
-        </article>
-      </div>
-      <div class="desktop-catalog"><a class="btn outline" style="color:#171717;border-color:#171717" href="discografia.html#discografia">Ver las 18 canciones ↗</a></div>
-      <div class="mobile-discography-more wrap" aria-label="Más música de MK MAIK">
-        <a class="mobile-discography-page-link" href="discografia.html#discografia" aria-label="Ver las 18 canciones de MK MAIK en la página de discografía">VER LAS 18 CANCIONES <span aria-hidden="true">↗</span></a>
-        <p class="mobile-discography-platform-label">O ESCÚCHALO EN</p>
-        <div class="mobile-discography-platforms">
-          <a href="https://open.spotify.com/intl-es/artist/3OY7Gz7pqpO8EOO5Ahuzsq" target="_blank" rel="noopener noreferrer">SPOTIFY <span aria-hidden="true">↗</span></a>
-          <a href="https://music.apple.com/es/artist/mk-maik/1501827008" target="_blank" rel="noopener noreferrer">APPLE MUSIC <span aria-hidden="true">↗</span></a>
+      <div class="mk-studio">
+        <div class="mk-story">
+          <div class="mk-kicker">MK MAIK &nbsp; / &nbsp; Discografía</div>
+          <h2>Cada canción,<br>un capítulo.</h2>
+          <p>Hay historias que me cuesta contar hablando y me salen cantando. Aquí tienes cuatro de ellas.</p>
+          <a class="mk-go" href="https://open.spotify.com/artist/3OY7Gz7pqpO8EOO5Ahuzsq" target="_blank" rel="noopener noreferrer">Escuchar en Spotify <span aria-hidden="true">↗</span></a>
+          <div class="mk-art" aria-hidden="true"><div class="mk-disc"></div><div class="mk-sleeve"><img src="assets/images%203/frecuencia-foto.jpg" alt=""><b>MK MAIK</b></div></div>
+        </div>
+        <div class="mk-deck">
+          <div class="mk-kicker">Selección de MK MAIK <span>01 — 04</span></div>
+          <article class="mk-row">
+            <button type="button" aria-label="Reproducir Frecuencia" aria-pressed="false" hidden>▶</button>
+            <div><h3>Frecuencia</h3><p>Una canción sobre esa conexión que se siente antes de ponerle nombre.<br>Letra de Aris Gómez Olalla · Epic Records.</p></div>
+            <time>—</time>
+            <audio src="assets/audio/frecuencia.m4a" controls preload="metadata"></audio>
+            <input hidden type="range" min="0" max="1000" value="0" aria-label="Avanzar en Frecuencia">
+          </article>
+<article class="mk-row">
+            <button type="button" aria-label="Reproducir ROSÉ" aria-pressed="false" hidden>▶</button>
+            <div><h3>ROSÉ</h3><p>Una fiesta exclusiva. Un secreto peligroso. Un refugio donde todo puede cambiar.</p></div>
+            <time>—</time>
+            <audio src="assets/audio/rose.mp3" controls preload="metadata"></audio>
+            <input hidden type="range" min="0" max="1000" value="0" aria-label="Avanzar en ROSÉ">
+          </article>
+<article class="mk-row">
+            <button type="button" aria-label="Reproducir One Of One" aria-pressed="false" hidden>▶</button>
+            <div><h3>One Of One</h3><p>Del niño que callaba en el colegio al hombre que hoy se sube a un escenario.</p></div>
+            <time>—</time>
+            <audio src="assets/audio/one-of-one.mp3" controls preload="metadata"></audio>
+            <input hidden type="range" min="0" max="1000" value="0" aria-label="Avanzar en One Of One">
+          </article>
+<article class="mk-row">
+            <button type="button" aria-label="Reproducir Fanática" aria-pressed="false" hidden>▶</button>
+            <div><h3>Fanática</h3><p>Para quienes se saben la letra y empiezan a cantar antes de que llegue el estribillo.</p></div>
+            <time>—</time>
+            <audio src="assets/audio/fanatica.mp3" controls preload="metadata"></audio>
+            <input hidden type="range" min="0" max="1000" value="0" aria-label="Avanzar en Fanática">
+          </article>
+          <a class="mk-all" href="discografia.html#discografia">Ver las 18 canciones <span aria-hidden="true">→</span></a>
+          <div class="mk-error" role="status"></div>
         </div>
       </div>
       <div class="bill-bridge wrap">
@@ -541,5 +550,24 @@ a.mk-spotify:hover,a.mk-spotify:focus-visible{background:#282828;color:#ffe197}
 
   <script src="script.js"></script>
 <script src="mobile-menu.js" defer></script>
-</body>
+<script>
+(()=>{
+ const status=document.querySelector('.mk-error');
+ const fmt=n=>Math.floor(n/60)+':'+String(Math.floor(n%60)).padStart(2,'0');
+ document.querySelectorAll('.mk-row').forEach(row=>{
+  const audio=row.querySelector('audio'),btn=row.querySelector('button'),seek=row.querySelector('input'),time=row.querySelector('time'),name=row.querySelector('h3').textContent;
+  audio.controls=false;btn.hidden=false;
+  function refresh(){
+   const on=!audio.paused&&!audio.ended,ok=Number.isFinite(audio.duration)&&audio.duration>0;
+   btn.textContent=on?'Ⅱ':'▶';btn.setAttribute('aria-pressed',String(on));btn.setAttribute('aria-label',(on?'Pausar ':'Reproducir ')+name);
+   seek.hidden=!ok||(!on&&!audio.currentTime)||audio.ended;
+   if(ok){time.textContent=fmt(on?audio.currentTime:audio.duration);seek.value=Math.round(audio.currentTime/audio.duration*1000);seek.setAttribute('aria-valuetext',fmt(audio.currentTime)+' de '+fmt(audio.duration))}
+  }
+  btn.onclick=()=>{status.textContent='';if(!audio.paused){audio.pause();return}audio.play().catch(e=>{if(e.name!=='AbortError')status.textContent='No se pudo reproducir '+name+'. Prueba en Spotify.';refresh()})};
+  seek.oninput=()=>{if(Number.isFinite(audio.duration))audio.currentTime=audio.duration*seek.value/1000};
+  ['loadedmetadata','timeupdate','play','pause','ended','durationchange'].forEach(ev=>audio.addEventListener(ev,refresh));refresh();
+ });
+ document.getElementById('introAudio').addEventListener('pause',()=>document.getElementById('muteBtn').textContent='▶');
+})();
+</script></body>
 </html>
